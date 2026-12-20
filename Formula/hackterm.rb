@@ -3,8 +3,8 @@ class Hackterm < Formula
 
   desc "Fake hacking screen for your terminal, like the ones in movies"
   homepage "https://github.com/Farrooss/hackterm"
-  url "https://github.com/Farrooss/hackterm/archive/refs/tags/v0.0.7.tar.gz"
-  sha256 "d6fbbdbbc1b0b2128387f8d61bd6b750fa8dcca8febcda02fef988aca83376fe"
+  url "https://github.com/Farrooss/hackterm/archive/refs/tags/v0.0.8.tar.gz"
+  sha256 "54c0cd2498e44264c9df50c1fa3a689803fe2be8604380ac26e2084f1fc21e9c"
   license "MIT"
 
   depends_on "python@3.14"
